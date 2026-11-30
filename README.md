@@ -6,7 +6,7 @@
      /_____/_/   \____/\__/_/\___/\__,_(_)   
                                         
                   version 1.41
-        By: TJ Enterprises (TJE)
+        By: Wilderland Software (WLD)
      Copyright (c) 2005-2026 Elwynor Technologies
 </pre>
 
@@ -123,20 +123,20 @@
 
  This is a Worldgroup 3.2 / Major BBS v10 module. It's compiled using Borland
  C/C++ 5.0 for Worldgroup 3.2. If you have a working Worldgroup 3.2 development
- kit, a simple "make -f TJEEROT" should do it! For Major BBS v10, import this
+ kit, a simple "make -f WLDERT" should do it! For Major BBS v10, import this
  project folder in the isv/ subtree of Visual Studio 2026, right click the
  project name and choose build! When ready to build for "release", ensure you
  are building for release.
 
  This module also supports cross-compilation to the DOS-based Worldgroup 2
  platform using Borland C/C++ 4.52 for DOS. Use the mkv2p.bat file in the
- dev kit to do this: mkv2p TJEEROT. The DOSDAT folder holds the DOS Btrieve
+ dev kit to do this: mkv2p WLDERT. The DOSDAT folder holds the DOS Btrieve
  data files for that platform; NTDAT holds the NT and V10 ones.
 
 ## PACKING UP
 
  The DIST folder includes all of the items that should be packaged up in a 
- TJEEROT.ZIP. When unzipped in a Worldgroup 3.2 or Major BBS V10 installation 
+ WLDERT.ZIP. When unzipped in a Worldgroup 3.2 or Major BBS V10 installation 
  folder, it "installs" the module.
 
  The GALV3.DLL should not be included unless you're packaging for WG2 DOS.

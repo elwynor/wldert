@@ -1,5 +1,5 @@
 ###############################################################################
-#####               This makefile generates TJEEROT.DLL                   #####
+#####               This makefile generates WLDERT.DLL                    #####
 ###############################################################################
 !include $(WGDEV)\src\gcrules.mak
 
@@ -18,13 +18,13 @@ DEFILE = $(WGLIBDIR)\mathdef.def
 !endif
 
 VIRFILES =          \
-     GCVIRDAT\tjeerot.vir
+     GCVIRDAT\wldert.vir
 
 OBJFILES =          \
-     ${TEMPDIR}\tjeerot.obj    \
-     ${TEMPDIR}\tjeerotr.obj
+     ${TEMPDIR}\wldert.obj    \
+     ${TEMPDIR}\wldertr.obj
 
-tjeerot.dll:        \
+wldert.dll:        \
      $(GCBUILD)     \
      $(OBJFILES)    \
      $(DLLLIB)      \

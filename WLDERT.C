@@ -2,14 +2,14 @@
  *                                                                           *
  *    Erotica Version 1.41                                                   *
  *                                                                           *
- *    TJEEROT.C                                                              *
+ *    WLDERT.C                                                               *
  *    Erotica Game Service Handler                                           *
  *                                                                           *
  *    By - Mike Polzin                               6/02/93                 *
  *    Designed by Theresa Thorsen                                            *
  *    v1.41 - Major BBS v10 conversion - R. Hadsall  4/18/2023               *
  *          - v10/WG32 single project  - R. Hadsall  8/10/2024               *
- *          - Rename to TJE ISV tag    - R. Hadsall 11/30/2026               *
+ *          - Rename to WLD ISV tag    - R. Hadsall 11/30/2026               *
  *                                                                           *
  * Copyright (C) 2005-2026 Rick Hadsall.  All Rights Reserved.               *
  *                                                                           *
@@ -30,9 +30,9 @@
 
 #include "gcomm.h"
 #include "majorbbs.h"
-#include "tjeerot.h"
-#include "tjeeroti.h"
-#include "tjeerotp.h"
+#include "wldert.h"
+#include "wlderti.h"
+#include "wldertp.h"
 
 typedef INT (*IVOIDFUNC)(VOID);
 
@@ -86,21 +86,21 @@ static
 struct ertplayer *pspp;/* scratch vbl used by ert_init_see & ert_see_nxtp */
 
 VOID EXPORT
-init__tjeerot(VOID)
+init__wldert(VOID)
 {
 	
-   stzcpy(ertmod.descrp, gmdnam("TJEEROT.MDF"), MNMSIZ);
+   stzcpy(ertmod.descrp, gmdnam("WLDERT.MDF"), MNMSIZ);
    ertstt = register_module(&ertmod);
 
    ertplayer = (struct ertplayer *)alcmem(nterms*sizeof(struct ertplayer));
    dclvda(sizeof(struct ertuser));
    setmem(ertplayer, nterms*sizeof(struct ertplayer), 0);
 
-   ertmsg = opnmsg("tjeerot.mcv");
+   ertmsg = opnmsg("wldert.mcv");
    ert_tag_msg = ynopt(ERTTAG);
    item_counter = (SHORT)numopt(ITEMSPD, 1, 150);
 
-   ertbb = dfaOpen("tjeerot.dat", sizeof(struct ertplayer), NULL);
+   ertbb = dfaOpen("wldert.dat", sizeof(struct ertplayer), NULL);
 
    ert_evnt1 = 0;
    ert_evnt2 = 0;

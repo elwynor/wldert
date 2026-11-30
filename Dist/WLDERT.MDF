@@ -1,10 +1,10 @@
-; TJEEROT.MDF
+; WLDERT.MDF
 
 Module Name: Erotica!
 
 Developer: Elwynor Technologies
 
-Original Developer: TJ Enterprises
+Original Developer: Wilderland Software
 
 Requires:
 Replaces:
@@ -13,8 +13,8 @@ Install:
 
 Online user manual: 
 
-DLLs: TJEEROT
-MSGs: TJEEROT
+DLLs: WLDERT
+MSGs: WLDERT
 
 Btrieve page size: 1024
 Btrieve files:     1

@@ -1,6 +1,6 @@
-; Filename: TJEEROT_LIB.DEF
-LIBRARY TJEEROT.DLL
+; Filename: WLDERT_LIB.DEF
+LIBRARY WLDERT.DLL
 ; *** Visual Studio 2019 EXPORT ALIASES ONLY ***
-; Erotica! by TJ Enterprises - Copyright (c) 2026 Elwynor Technologies
+; Erotica! by Wilderland Software - Copyright (c) 2026 Elwynor Technologies
 EXPORTS
-    init__tjeerot=_init__tjeerot	@1
+    init__wldert=_init__wldert	@1

@@ -2,14 +2,14 @@
  *                                                                           *
  *    Erotica Version 1.41                                                   *
  *                                                                           *
- *    TJEEROTP.H                                                             *
+ *    WLDERTP.H                                                              *
  *    Erotica Function Prototype Header File                                 *
  *                                                                           *
  *    By - Mike Polzin                               6/02/93                 *
  *    Designed by Theresa Thorsen                                            *
  *    v1.41 - Major BBS v10 conversion - R. Hadsall  4/18/2023               *
  *          - v10/WG32 single project  - R. Hadsall  8/10/2024               *
- *          - Rename to TJE ISV tag    - R. Hadsall 11/30/2026               *
+ *          - Rename to WLD ISV tag    - R. Hadsall 11/30/2026               *
  *                                                                           *
  * Copyright (C) 2005-2026 Rick Hadsall.  All Rights Reserved.               *
  *                                                                           *
@@ -30,12 +30,12 @@
 
 #include "gcomm.h"
 
-/* In TJEEROT.C */
+/* In WLDERT.C */
 VOID zonkhl(CHAR *stg);
 SHORT isupperorlower(CHAR *stg);
 GBOOL erotica_input(VOID);
 GBOOL ert_intro(VOID);
-VOID EXPORT init__tjeerot(VOID);
+VOID EXPORT init__wldert(VOID);
 SHORT ert_init(INT usrnum);
 SHORT ert_prep(VOID);
 SHORT ert_rest(VOID);

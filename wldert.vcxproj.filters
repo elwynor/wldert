@@ -15,29 +15,29 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <None Include="TJEEROT_EXP.DEF">
+    <None Include="WLDERT_EXP.DEF">
       <Filter>Source Files</Filter>
     </None>
-    <None Include="TJEEROT_LIB.DEF">
+    <None Include="WLDERT_LIB.DEF">
       <Filter>Source Files</Filter>
     </None>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="TJEEROT.H">
+    <ClInclude Include="WLDERT.H">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="TJEEROTI.H">
+    <ClInclude Include="WLDERTI.H">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="TJEEROTP.H">
+    <ClInclude Include="WLDERTP.H">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="TJEEROT.C">
+    <ClCompile Include="WLDERT.C">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="TJEEROTR.C">
+    <ClCompile Include="WLDERTR.C">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

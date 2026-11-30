@@ -1,5 +1,5 @@
 
-LEVEL3 {TJ Enterprises: Erotica}
+LEVEL3 {Wilderland Software: Erotica}
 
  You may want to limit access to Erotica to certain
  users.  If this is the case, fill this option in
@@ -11,7 +11,7 @@ LEVEL3 {TJ Enterprises: Erotica}
 ERTKEY {ADULT} S 15 Key required to play Erotica
 
 
-LEVEL4 {TJ Enterprises: Erotica}
+LEVEL4 {Wilderland Software: Erotica}
 
  This option allows you to either turn on or off
  the logon tag message for Erotica. If you wish to
@@ -31,7 +31,7 @@ ERTTAG {Toggle Erotica logon message on? YES} B
 ITEMSPD {Item production Rate: 40} N 1 150
 
 
-LEVEL6 {TJ Enterprises: Erotica}
+LEVEL6 {Wilderland Software: Erotica}
 
 
 NORMM {***

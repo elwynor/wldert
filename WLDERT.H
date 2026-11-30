@@ -1,4 +1,4 @@
-/*  Message-number definitions derived from "TJEEROT.MSG"  */
+/*  Message-number definitions derived from "WLDERT.MSG"  */
 
 #define ERTKEY      1
 #define ERTTAG      3
