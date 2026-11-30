@@ -1,6 +1,6 @@
-; Filename: ELWEROT_EXP.DEF
-LIBRARY ELWEROT.DLL
+; Filename: TJEEROT_EXP.DEF
+LIBRARY TJEEROT.DLL
 ; *** Visual Studio 2019 EXPORT ALIASES ONLY ***
-; Module Description Here - Copyright (c) Skynet, Inc.
+; Erotica! by TJ Enterprises - Copyright (c) 2026 Elwynor Technologies
 EXPORTS
-	_init__elwerot=init__elwerot	@1
+	_init__tjeerot=init__tjeerot	@1

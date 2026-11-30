@@ -1,5 +1,5 @@
 
-LEVEL3 {Elwynor Technologies: Erotica}
+LEVEL3 {TJ Enterprises: Erotica}
 
  You may want to limit access to Erotica to certain
  users.  If this is the case, fill this option in
@@ -11,7 +11,7 @@ LEVEL3 {Elwynor Technologies: Erotica}
 ERTKEY {ADULT} S 15 Key required to play Erotica
 
 
-LEVEL4 {Elwynor Technologies: Erotica}
+LEVEL4 {TJ Enterprises: Erotica}
 
  This option allows you to either turn on or off
  the logon tag message for Erotica. If you wish to
@@ -31,7 +31,7 @@ ERTTAG {Toggle Erotica logon message on? YES} B
 ITEMSPD {Item production Rate: 40} N 1 150
 
 
-LEVEL6 {Elwynor Technologies: Erotica}
+LEVEL6 {TJ Enterprises: Erotica}
 
 
 NORMM {***
@@ -362,7 +362,7 @@ COLOROFF {[0m} T
 WELC1 {[40m[2J[0;31mв  Т жФФП в  Т[5Cв  Т жФФП в  Т вФФП[6CФТФ в  Т  жФП жФвФП[2;1HгФФД К  Г К  Г[5CЧФФД ЧФФД гЗкй ЧФ[9CГ  К  Г  гФП   К[3;1HгФФй гФФй гФФй[5Cа  С а  С  гй  аФФй[5CгФй  гФФй гФФй   а[4;1HвФФП жФФП жФвФП вФФП вФФП вФФП вФФП[5CжФвФП[s
 [u в  Т вФФП[5;1HЧФ   К  Г   К   ЧФ   ЧФТй ЧФ   К  Г[7CК   ЧФФД ЧФ[6;1HаФФй а  С   а   аФФй а С  аФФй аФФй[7Cа   а  С аФФй o  o  o  o[7;1H[8;1H[9;1H[10;1H[1;35mЩЭЭЭЭЭИ ЩЭЭЭЭЭЭИ ЩЭЭЭЭЭЭИ ЩЭЭЭЭЭИ ЩЭЭЭИ ЩЭЭЭЭЭИ ЩЭЭЭЭЭЭИ[11;1HК еЭЭЭО К еЭЭЛ Г К [s
 [uеЭЭЛ Г ШЭЛ еЭО ШЛ еО К еЭЛ Г К еЭЭЛ Г[12;1HК дЭИ   К дЭЭМ Г К Г  К Г   К Г    К Г  К Г ШЭО К дЭЭМ Г[13;1HК еЭО   К еЭЛ еО К Г  К Г   К Г    К Г  К Г ЩЭИ К еЭЭЛ Г[14;1HК дЭЭЭИ К Г К дИ К дЭЭМ Г   К Г   ЩМ дИ К дЭМ Г К Г  К Г[5C[0;31mжФП  жФФП жФ[s
-[uФП вФФП[1;35mШЭЭЭЭЭО ШЭО ШЭЭО ШЭЭЭЭЭЭО   ШЭО   ШЭЭЭО ШЭЭЭЭЭО ШЭО  ШЭО[5C[0;31mжФй  К  Г К  Г ЧФ[16;1H[61CгФФй гФФй а  С аФФй[18;1H[22C[35mMBBS'S FIRST ADULT FANTASY GAME![19;1H[20;1H[13C(c) 2024 Elwynor Technologies and Rick Hadsall  
+[uФП вФФП[1;35mШЭЭЭЭЭО ШЭО ШЭЭО ШЭЭЭЭЭЭО   ШЭО   ШЭЭЭО ШЭЭЭЭЭО ШЭО  ШЭО[5C[0;31mжФй  К  Г К  Г ЧФ[16;1H[61CгФФй гФФй а  С аФФй[18;1H[22C[35mMBBS'S FIRST ADULT FANTASY GAME![19;1H[20;1H[13C(c) 2005-2026 Elwynor Technologies and Rick Hadsall  
 [21;1H[22;1H[23;1H[24;1H[25;1H[0m} T zone ansi
 
 
@@ -370,7 +370,7 @@ WELC2 {[40m[2J[9C[0;1;35mммммммм ммм ммм ммммммм[7Cммммммм ммм[5Cммммммм м
 [uл[5Cлмммммл лмл лмл   лмл[5;1H[6;1H[7;1H[5;37;44mкФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФПГ[0;1;44mмлллллллллм[1Cмллллллллм[3Cмлллллллм[2Cмллллллллллм[2Cмлм[3Cмлллллллм[3Cмлллллллм[1C[5mГГ[40m[s
 [u[0;1;44mлллл[4Cппп[1Cлллп[3Cпллл[1Cллллппплллл[1Cппппллллпппп[1Cллллл[1Cллллп[2Cпллл[1Cллллппплллл[5mГГ[0;1;44mллллммммм[3Cлллм[3Cмллл[1Cллл[5Cллл[5Cлллл[5Cллллл[1Cлллл[8Cллллмммлллл[5mГГ[0;1;44mллллппппп[3Cлллллллллп[2C[40m[s
 [u[44mллл[5Cллл[5Cлллл[5Cллллл[1Cлллл[8Cллллллллллл[5mГГ[0;1;44mлллл[4Cммм[1Cлллл[1Cпллллм[1Cллллмммлллл[5Cлллл[5Cллллл[1Cллллм[2Cмллл[1Cлллл[3Cлллл[5mГГ[0;1;44mплллллллллп[1Cпллп[3Cпллп[2Cплллллллп[6Cпллп[6Cплп[3Cпллллл[40m[s
-[u[44mллп[2Cпллп[3Cпллп[5mГРФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФй[16;1H[17;1H[25C[0;1;33mMBBS'S FIRST ADULT FANTASY GAME![18;1H[19;1H[16C(c) 2024 Elwynor Technologies and Rick Hadsall  [20;1H
+[u[44mллп[2Cпллп[3Cпллп[5mГРФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФй[16;1H[17;1H[25C[0;1;33mMBBS'S FIRST ADULT FANTASY GAME![18;1H[19;1H[16C(c) 2005-2026 Elwynor Technologies and Rick Hadsall  [20;1H
 [21;1H[22;1H[23;1H[24;1H[25;1H[0m} T cumplay ansi
 
 
@@ -382,7 +382,7 @@ WELC3 {
 [u[34mпп[6Cпп  пп   пп   пп[5Cпп[6Cпп    пп   пп пп   пп [37mГ  [44mEROTIC[12;1H  EROTICA[40mГ [0;32mппппппп пп   пп   ппппп[6Cпп    пппппп   ппппп  пп   пп [1;37mГ[0mA [44m [1mEROTI[13;1HA  EROTIC[40mРФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФФ[s
 [uФФФФФФФФФФФФФФФФФФФФФФФФФФФй[0mCA[44m  [1mEROT[14;1HCA  EROTICA [1C[0mEROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTIC[1;44mA  ERO[15;1HICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  ER[16;1HTI[40m[s
 [u[44mCA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  E[17;1HOTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  [18;1HROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA[40m[s
-[u[44m  EROTICA [19;1HEROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA[20;1H[21;1H[25C[33;40mMBBS'S FIRST ADULT FANTASY GAME![22;1H[16C(c) 2024 Elwynor Technologies and Rick Hadsall   [23;1H[24;1H[25;1H[0m} T erotica ansi
+[u[44m  EROTICA [19;1HEROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA  EROTICA[20;1H[21;1H[25C[33;40mMBBS'S FIRST ADULT FANTASY GAME![22;1H[16C(c) 2005-2026 Elwynor Technologies and Rick Hadsall   [23;1H[24;1H[25;1H[0m} T erotica ansi
 
 
 WELC4 {
@@ -396,7 +396,7 @@ WELC4 {
 	   ::     ::  ::.  ::  ::   ::   ::  ::  ::  ::   ::
 	   :::::: ::   ::   ::::    ::   ::   ::::  ::     ::
 
-	     (c) 2024 Elwynor Technologies and Rick Hadsall
+	     (c) 2005-2026 Elwynor Technologies and Rick Hadsall
 		       The ONLY Adult game for Galacticomm
 
 

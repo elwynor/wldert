@@ -2,15 +2,16 @@
  *                                                                           *
  *    Erotica Version 1.41                                                   *
  *                                                                           *
- *    ELWEROTP.H                                                             *
+ *    TJEEROTP.H                                                             *
  *    Erotica Function Prototype Header File                                 *
  *                                                                           *
  *    By - Mike Polzin                               6/02/93                 *
  *    Designed by Theresa Thorsen                                            *
  *    v1.41 - Major BBS v10 conversion - R. Hadsall  4/18/2023               *
  *          - v10/WG32 single project  - R. Hadsall  8/10/2024               *
+ *          - Rename to TJE ISV tag    - R. Hadsall 11/30/2026               *
  *                                                                           *
- * Copyright (C) 2005-2024 Rick Hadsall.  All Rights Reserved.               *
+ * Copyright (C) 2005-2026 Rick Hadsall.  All Rights Reserved.               *
  *                                                                           *
  * This program is free software: you can redistribute it and/or modify      *
  * it under the terms of the GNU Affero General Public License as published  *
@@ -25,38 +26,16 @@
  * You should have received a copy of the GNU Affero General Public License  *
  * along with this program. If not, see <https://www.gnu.org/licenses/>.     *
  *                                                                           *
- * Additional Terms for Contributors:                                        *
- * 1. By contributing to this project, you agree to assign all right, title, *
- *    and interest, including all copyrights, in and to your contributions   *
- *    to Rick Hadsall and Elwynor Technologies.                              *
- * 2. You grant Rick Hadsall and Elwynor Technologies a non-exclusive,       *
- *    royalty-free, worldwide license to use, reproduce, prepare derivative  *
- *    works of, publicly display, publicly perform, sublicense, and          *
- *    distribute your contributions                                          *
- * 3. You represent that you have the legal right to make your contributions *
- *    and that the contributions do not infringe any third-party rights.     *
- * 4. Rick Hadsall and Elwynor Technologies are not obligated to incorporate *
- *    any contributions into the project.                                    *
- * 5. This project is licensed under the AGPL v3, and any derivative works   *
- *    must also be licensed under the AGPL v3.                               *
- * 6. If you create an entirely new project (a fork) based on this work, it  *
- *    must also be licensed under the AGPL v3, you assign all right, title,  *
- *    and interest, including all copyrights, in and to your contributions   *
- *    to Rick Hadsall and Elwynor Technologies, and you must include these   *
- *    additional terms in your project's LICENSE file(s).                    *
- *                                                                           *
- * By contributing to this project, you agree to these terms.                *
- *                                                                           *
  *****************************************************************************/
 
 #include "gcomm.h"
 
-/* In ELWEROT.C */
+/* In TJEEROT.C */
 VOID zonkhl(CHAR *stg);
 SHORT isupperorlower(CHAR *stg);
 GBOOL erotica_input(VOID);
 GBOOL ert_intro(VOID);
-VOID EXPORT init__elwerot(VOID);
+VOID EXPORT init__tjeerot(VOID);
 SHORT ert_init(INT usrnum);
 SHORT ert_prep(VOID);
 SHORT ert_rest(VOID);

@@ -15,29 +15,29 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <None Include="ELWEROT_EXP.DEF">
+    <None Include="TJEEROT_EXP.DEF">
       <Filter>Source Files</Filter>
     </None>
-    <None Include="ELWEROT_LIB.DEF">
+    <None Include="TJEEROT_LIB.DEF">
       <Filter>Source Files</Filter>
     </None>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="ELWEROT.H">
+    <ClInclude Include="TJEEROT.H">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="ELWEROTI.H">
+    <ClInclude Include="TJEEROTI.H">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="ELWEROTP.H">
+    <ClInclude Include="TJEEROTP.H">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="ELWEROT.C">
+    <ClCompile Include="TJEEROT.C">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="ELWEROTR.C">
+    <ClCompile Include="TJEEROTR.C">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

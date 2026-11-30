@@ -1,8 +1,10 @@
-; ELWEROT.MDF
+; TJEEROT.MDF
 
 Module Name: Erotica!
 
 Developer: Elwynor Technologies
+
+Original Developer: TJ Enterprises
 
 Requires:
 Replaces:
@@ -11,8 +13,8 @@ Install:
 
 Online user manual: 
 
-DLLs: ELWEROT
-MSGs: ELWEROT
+DLLs: TJEEROT
+MSGs: TJEEROT
 
 Btrieve page size: 1024
 Btrieve files:     1
